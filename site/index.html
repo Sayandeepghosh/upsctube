@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#604de0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      name="description"
+      content="Explore curated UPSC lectures and courses by subject and language."
+    />
+    <title>UPSCTube · UPSC lectures and courses</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./app.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("up:theme") || "light";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="empty" role="status">
+        <img src="./mark.svg" alt="UPSCTube" width="42" height="42" />Loading
+        lectures…
+      </div>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

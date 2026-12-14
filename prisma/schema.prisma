@@ -1,0 +1,139 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Subject {
+  id           Int                @id @default(autoincrement())
+  slug         String             @unique
+  name         String
+  icon         String
+  description  String             @default("")
+  displayOrder Int
+  topics       Subcategory[]
+  videos       VideoCategory[]
+  playlists    PlaylistCategory[]
+}
+
+model Subcategory {
+  id        Int                @id @default(autoincrement())
+  subjectId Int
+  subject   Subject            @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  name      String
+  slug      String
+  videos    VideoCategory[]
+  playlists PlaylistCategory[]
+
+  @@unique([subjectId, slug])
+}
+
+model Channel {
+  id               Int        @id @default(autoincrement())
+  youtubeChannelId String     @unique
+  name             String
+  description      String?
+  thumbnailUrl     String?
+  videos           Video[]
+  playlists        Playlist[]
+}
+
+model Video {
+  id              Int             @id @default(autoincrement())
+  youtubeVideoId  String          @unique
+  title           String
+  description     String
+  thumbnailUrl    String
+  channelId       Int?
+  channel         Channel?        @relation(fields: [channelId], references: [id])
+  durationSeconds Int
+  publishedAt     DateTime?
+  language        String
+  available       Boolean
+  embeddable      Boolean
+  reason          String?
+  standalone      Boolean         @default(false)
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+  lastSyncedAt    DateTime
+  category        VideoCategory?
+  courses         PlaylistVideo[]
+
+  @@index([channelId])
+  @@index([available, embeddable, language])
+  @@index([lastSyncedAt])
+  @@index([durationSeconds])
+}
+
+model Playlist {
+  id                Int               @id @default(autoincrement())
+  youtubePlaylistId String            @unique
+  title             String
+  editorialTitle    String?
+  description       String
+  thumbnailUrl      String
+  language          String
+  channelId         Int
+  channel           Channel           @relation(fields: [channelId], references: [id])
+  enabled           Boolean
+  lastSyncedAt      DateTime
+  category          PlaylistCategory?
+  entries           PlaylistVideo[]
+
+  @@index([channelId])
+  @@index([enabled, language])
+  @@index([lastSyncedAt])
+}
+
+model PlaylistVideo {
+  playlistId Int
+  videoId    Int
+  position   Int
+  playlist   Playlist @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+  video      Video    @relation(fields: [videoId], references: [id], onDelete: Cascade)
+
+  @@id([playlistId, videoId])
+  @@unique([playlistId, position])
+  @@index([videoId])
+}
+
+// Manual classification takes precedence over inherited course classifications.
+model VideoCategory {
+  videoId       Int          @id
+  video         Video        @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  subjectId     Int
+  subject       Subject      @relation(fields: [subjectId], references: [id])
+  subcategoryId Int?
+  subcategory   Subcategory? @relation(fields: [subcategoryId], references: [id])
+
+  @@index([subjectId, subcategoryId])
+}
+
+model PlaylistCategory {
+  playlistId    Int          @id
+  playlist      Playlist     @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+  subjectId     Int
+  subject       Subject      @relation(fields: [subjectId], references: [id])
+  subcategoryId Int?
+  subcategory   Subcategory? @relation(fields: [subcategoryId], references: [id])
+
+  @@index([subjectId, subcategoryId])
+}
+
+model SyncLog {
+  id            Int       @id @default(autoincrement())
+  source        String
+  status        String
+  startedAt     DateTime  @default(now())
+  completedAt   DateTime?
+  videosAdded   Int       @default(0)
+  videosUpdated Int       @default(0)
+  duplicates    Int       @default(0)
+  unavailable   Int       @default(0)
+  errorMessage  String?
+
+  @@index([startedAt])
+}

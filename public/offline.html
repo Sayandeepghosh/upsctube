@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>UPSCTube · Offline</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font: 16px/1.5 system-ui;
+        margin: 5vh auto;
+        padding: 16px;
+        max-width: 680px;
+        color: #242238;
+      }
+      img {
+        vertical-align: middle;
+      }
+      h1 {
+        font-size: 23px;
+      }
+      h2 {
+        font-size: 18px;
+        margin-top: 32px;
+      }
+      p {
+        color: #65647a;
+      }
+      li {
+        padding: 8px 0;
+      }
+      a {
+        color: #5841cd;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #15141c;
+          color: white;
+        }
+        a,
+        p {
+          color: #bcb1fd;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1><img width="34" src="/mark.svg" alt="" /> UPSCTube</h1>
+    <h2>You’re offline</h2>
+    <p>Your library is on this device. Reconnect to play YouTube lectures.</p>
+    <a href="/">Try again</a>
+    <main></main>
+    <script src="/offline.js"></script>
+  </body>
+</html>

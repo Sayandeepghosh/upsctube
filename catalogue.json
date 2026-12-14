@@ -1,0 +1,1330 @@
+{
+  "playlists": [
+    {
+      "id": "PLyyn8VQuwuVTfPolWvlpFFPycM8yrwkkE",
+      "subject": "polity",
+      "language": "English"
+    },
+    {
+      "id": "PLKD059AFEBpzBxQU-ulFgxVGyaSLhjCjv",
+      "subject": "polity",
+      "language": "Hindi"
+    },
+    {
+      "id": "PLXLsXwBXH6BnWbHBuUpUok4EhVd8Jkyp1",
+      "subject": "polity",
+      "language": "Hinglish"
+    },
+    {
+      "id": "PL05Ri6GhHRAeE2nSjXQCVAP5jpZAloIPG",
+      "subject": "polity",
+      "language": "Tamil"
+    },
+    {
+      "id": "PLMDetQy00TVleGpEtzwkA0rl6Hkruz9XX",
+      "subject": "modern-history",
+      "language": "English"
+    },
+    {
+      "id": "PLKD059AFEBpxNTe3ZMXW3Fs4LzYnk16L_",
+      "subject": "ancient-history",
+      "language": "Hindi"
+    },
+    {
+      "id": "PLMDetQy00TVmYOzvKITF56ZOSJCE305hB",
+      "subject": "culture",
+      "language": "English"
+    },
+    {
+      "id": "PLyyn8VQuwuVQT6YCRAyNwFN9ftIjVuX6x",
+      "subject": "geography",
+      "language": "English"
+    },
+    {
+      "id": "PLyyn8VQuwuVT5rZPMxTwyHGpRCt6J_zxe",
+      "subject": "physical-geography",
+      "language": "English"
+    },
+    {
+      "id": "PL1vNLZF5gfwd7JBNWMaUNLHbDjJlknrt2",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "geography"
+    },
+    {
+      "id": "PLG_pOUNcDW45cN4l3kTR-m0I7SLPiA2Ih",
+      "subject": "economy",
+      "language": "English"
+    },
+    {
+      "id": "PLXLsXwBXH6Bl2puYJZWk9Rsf6Vi89I5Qa",
+      "subject": "economy",
+      "language": "Hinglish"
+    },
+    {
+      "id": "PLKD059AFEBpwIxaKh_WPUQhqYEvN8FQNd",
+      "subject": "environment",
+      "language": "Hindi"
+    },
+    {
+      "id": "PLXLsXwBXH6BkNAe5FuQN4nKn54258k4Oo",
+      "subject": "science",
+      "language": "Hinglish"
+    },
+    {
+      "id": "PLTWYSxOsBjqHL9qJvpoXzF06Hapc3rpmG",
+      "subject": "ethics",
+      "language": "English"
+    },
+    {
+      "id": "PLKD059AFEBpwUboylisdw9WJe7gPdF-Zn",
+      "subject": "csat",
+      "language": "Hindi",
+      "topic": "numeracy"
+    },
+    {
+      "id": "PLZTYLkxalE7L9k3jqMkURqvOoNAvtKUFn",
+      "subject": "answer-writing",
+      "language": "English"
+    },
+    {
+      "id": "PLQpF--VlgguSD3iIaPSkMlBZQs192qnJV",
+      "subject": "pyq",
+      "language": "English",
+      "topic": "prelims"
+    },
+    {
+      "id": "PL_GjLy2EFxpeUWmqsLYeLFi3CPANTq0IF",
+      "subject": "pyq",
+      "language": "Hindi",
+      "topic": "prelims"
+    },
+    {
+      "id": "PLHhQFcJxYgVs",
+      "subject": "current-affairs",
+      "language": "English",
+      "topic": "daily-analysis"
+    },
+    {
+      "id": "PLINHdZEHEdnk",
+      "subject": "international-relations",
+      "language": "English"
+    }
+  ],
+  "videos": [
+    {
+      "id": "9MYY4SXEGCE",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "aJ2PCdzUtmQ",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "CaEIoAql_XU",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "LNjgpTQe2Tc",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "DO1WAwdEE0g",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "6R5tLBNZZAQ",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "JCgyzXe1cbU",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "5XK89zSgK8o",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "TVz6qKbYBmE",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "0U9KDQnIsNk",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    }
+  ],
+  "overrides": [
+    {
+      "id": "tWlcU6qF8XI",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "T-rJZBiu94s",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "JeZRRGPR5CE",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "neByYWaZN3w",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "_Ap4kCkP_xU",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "7kovULlbJkg",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "kgZcYDPERqU",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "xL2bKEEuaFM",
+      "subject": "polity",
+      "language": "English",
+      "topic": "fundamental-rights"
+    },
+    {
+      "id": "ey6mzofsWY8",
+      "subject": "polity",
+      "language": "English",
+      "topic": "fundamental-rights"
+    },
+    {
+      "id": "x33imzWauYY",
+      "subject": "polity",
+      "language": "English",
+      "topic": "fundamental-rights"
+    },
+    {
+      "id": "n_svCjeT4VU",
+      "subject": "polity",
+      "language": "English",
+      "topic": "dpsp"
+    },
+    {
+      "id": "Y3t5lyn-Ce8",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "LYNXysjrQZQ",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "RyTpyxEOMmM",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "7pbaR5cgL58",
+      "subject": "polity",
+      "language": "English",
+      "topic": "parliament"
+    },
+    {
+      "id": "29VMcE0bMUc",
+      "subject": "polity",
+      "language": "English",
+      "topic": "federalism"
+    },
+    {
+      "id": "gV1NhQVk8Gc",
+      "subject": "polity",
+      "language": "English",
+      "topic": "federalism"
+    },
+    {
+      "id": "DJ4oAHMCCho",
+      "subject": "polity",
+      "language": "English",
+      "topic": "federalism"
+    },
+    {
+      "id": "0mXaKfNjuuw",
+      "subject": "polity",
+      "language": "English",
+      "topic": "federalism"
+    },
+    {
+      "id": "l8NvRU63S6M",
+      "subject": "polity",
+      "language": "English",
+      "topic": "federalism"
+    },
+    {
+      "id": "9tQUTwLmbqE",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "4coxAmekWyo",
+      "subject": "polity",
+      "language": "English",
+      "topic": "constitution"
+    },
+    {
+      "id": "C8jwQg5jgq0",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "b9uwgAGuLW0",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "C4E0e-tEHJk",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "6HyGCUArhfI",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "b6G_mjAQhQU",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "ZM3SjxcQypE",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "dvu1o-WF-As",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "9RA2-sbmKWI",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "fundamental-rights"
+    },
+    {
+      "id": "Lu_i94yO93M",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "dpsp"
+    },
+    {
+      "id": "NsNP2abknWU",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "_e3aUSUbbmU",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "mjFw3pKGehs",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "s37nGay4te4",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "parliament"
+    },
+    {
+      "id": "EI7rvwkw3DQ",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "federalism"
+    },
+    {
+      "id": "mpwfjUJKbyE",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "federalism"
+    },
+    {
+      "id": "GZtmlD6far0",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "federalism"
+    },
+    {
+      "id": "bavlS-MqpMw",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "h6DOiZfC4tk",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "parliament"
+    },
+    {
+      "id": "MJjvkCh026I",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "parliament"
+    },
+    {
+      "id": "NiXfKCIaIaY",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "parliament"
+    },
+    {
+      "id": "lQNL9nsM2aE",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "DsttMOZFqpY",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "amYiDp9CSfI",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "pC9Txhrxp70",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "3Vcy6qsY_Wo",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "tXIG0afJgAA",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "vCdG-Q80tPo",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "w2rgrrmHByk",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "L8JuHfUckB8",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "local-government"
+    },
+    {
+      "id": "A1HRX14pch4",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "local-government"
+    },
+    {
+      "id": "Jci44LMuD0E",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "federalism"
+    },
+    {
+      "id": "hUxRn42Ndlw",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "federalism"
+    },
+    {
+      "id": "_ZgEuSNVzcg",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "VQQ5vcJKHhY",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "skoFbVs2xio",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "W0vHqgKJiCY",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "YistYe8jiRo",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "T2CVZrUB71E",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "7WVqqcsnOUo",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "MYEfpvcG1Kc",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "TrqPOGDk3UI",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "_MV6qzr0OiU",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "SUc8LCldc0w",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "IdcDvuOYPsA",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "RWFkRVWijqQ",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "ItcHkp8PBXk",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "1pdir1JB1QM",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "federalism"
+    },
+    {
+      "id": "nYlO0NvoffU",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "parliament"
+    },
+    {
+      "id": "pm_hvVP7joY",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "blOEDU1N64g",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "judiciary"
+    },
+    {
+      "id": "0RQS9LN4Sdk",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "VIGlC8mu8Mg",
+      "subject": "polity",
+      "language": "Hindi",
+      "topic": "constitution"
+    },
+    {
+      "id": "iv0BHypEw5Q",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "VDo0Hf1Cy_o",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "Ti5MumQpVHo",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "AP9dL6XiTPs",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "3Bs116rersY",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "tuuBl3xT3qU",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "KqB1Dw5vUDQ",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "wgeYe5hJjIY",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "fundamental-rights"
+    },
+    {
+      "id": "7NiehV66pQ8",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "dpsp"
+    },
+    {
+      "id": "9M_hTlmBk_M",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "eE1zpU9Ym9M",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "federalism"
+    },
+    {
+      "id": "yimqnop-ChM",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "0L6b3CCTn-A",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "parliament"
+    },
+    {
+      "id": "bFvXecP6x78",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "judiciary"
+    },
+    {
+      "id": "yM-U4YbkdD4",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "judiciary"
+    },
+    {
+      "id": "Lh3H9lAmFBg",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "local-government"
+    },
+    {
+      "id": "KEFG5-sXST8",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitution"
+    },
+    {
+      "id": "peINw_Pc5zY",
+      "subject": "polity",
+      "language": "Hinglish",
+      "topic": "constitutional-bodies"
+    },
+    {
+      "id": "QEQmaxAGaEI",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "GaE5RqVAiho",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "LtiAmEFzHwY",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "y9cnQUbjBbY",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "fundamental-rights"
+    },
+    {
+      "id": "da-Ork8a1B4",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "fundamental-rights"
+    },
+    {
+      "id": "Jzouu19j0JM",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "fW29niZJrYs",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "kauOFftwGVQ",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "LBt4abo_MQI",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "federalism"
+    },
+    {
+      "id": "24Z07YU85As",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "federalism"
+    },
+    {
+      "id": "G-YtoqEzu5I",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "iC5iw8D9Krw",
+      "subject": "polity",
+      "language": "Tamil",
+      "topic": "constitution"
+    },
+    {
+      "id": "LDu1nwaAY-Y",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "Yv32U1kRg0A",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "1ypt8XxeLNo",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "9e-Ej16amIs",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "UmEp8Y3fQ3g",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "mwuYd78fR2w",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "0lJoyqyyAjU",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "ASnGYrBanlA",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "PrUn1sf3WFk",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "3Da14COqSwk",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "RE5Em_Hg7dA",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "4nl1Z6xUOyY",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "rUUl5RUnQcw",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "revolt-of-1857"
+    },
+    {
+      "id": "_RnQCC6Df6Q",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "CAYIYngTRPE",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "v3KKpyDGNN4",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "YeS-tPwMtW0",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "freedom-struggle"
+    },
+    {
+      "id": "kUv_7SNi600",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "fsiES3-Kpzg",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "chtF4uVVVpU",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "mD6ywrXmC8Y",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "colonial-rule"
+    },
+    {
+      "id": "9rOEsljGQeo",
+      "subject": "ancient-history",
+      "language": "Hindi",
+      "topic": "indus-valley"
+    },
+    {
+      "id": "PbqBcPi_sTQ",
+      "subject": "ancient-history",
+      "language": "Hindi",
+      "topic": "vedic-period"
+    },
+    {
+      "id": "OHInWuAetRI",
+      "subject": "ancient-history",
+      "language": "Hindi",
+      "topic": "mauryas"
+    },
+    {
+      "id": "Ba1foooy2Lo",
+      "subject": "ancient-history",
+      "language": "Hindi",
+      "topic": "guptas"
+    },
+    {
+      "id": "TKJ29UugSao",
+      "subject": "geography",
+      "language": "English",
+      "topic": "physiography"
+    },
+    {
+      "id": "d-w_PgrqMDc",
+      "subject": "geography",
+      "language": "English",
+      "topic": "rivers"
+    },
+    {
+      "id": "1UsqaSrbEdY",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "geomorphology"
+    },
+    {
+      "id": "2P1C0bJfDQI",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "geomorphology"
+    },
+    {
+      "id": "-pIozPe0zT0",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "geomorphology"
+    },
+    {
+      "id": "zlAgnHyx61M",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "geomorphology"
+    },
+    {
+      "id": "3cvzw7zs7zc",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "geomorphology"
+    },
+    {
+      "id": "m5jt_esYcWs",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "climatology"
+    },
+    {
+      "id": "Z6alJFYLZ9I",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "climatology"
+    },
+    {
+      "id": "z5ZjsJgmhbE",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "climatology"
+    },
+    {
+      "id": "JOHslefUZhc",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "climatology"
+    },
+    {
+      "id": "9By9rFSwco4",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "climatology"
+    },
+    {
+      "id": "vGnx-svvfBw",
+      "subject": "physical-geography",
+      "language": "English",
+      "topic": "oceanography"
+    },
+    {
+      "id": "okvfDANNHQA",
+      "subject": "economy",
+      "language": "English",
+      "topic": "growth-and-development"
+    },
+    {
+      "id": "6i2GeqdVc_w",
+      "subject": "economy",
+      "language": "English",
+      "topic": "growth-and-development"
+    },
+    {
+      "id": "5ZtVHinyFkc",
+      "subject": "economy",
+      "language": "English",
+      "topic": "growth-and-development"
+    },
+    {
+      "id": "l9Gs9toRCug",
+      "subject": "economy",
+      "language": "English",
+      "topic": "fiscal-policy"
+    },
+    {
+      "id": "nnzMKvNwHFI",
+      "subject": "economy",
+      "language": "English",
+      "topic": "fiscal-policy"
+    },
+    {
+      "id": "neM7AkjGB5s",
+      "subject": "economy",
+      "language": "English",
+      "topic": "fiscal-policy"
+    },
+    {
+      "id": "qwDAsD5xCZ4",
+      "subject": "economy",
+      "language": "English",
+      "topic": "banking"
+    },
+    {
+      "id": "NXpYLhjnaY4",
+      "subject": "economy",
+      "language": "English",
+      "topic": "banking"
+    },
+    {
+      "id": "wIJmv8_1WD8",
+      "subject": "economy",
+      "language": "English",
+      "topic": "banking"
+    },
+    {
+      "id": "HAxH0vsUlYs",
+      "subject": "economy",
+      "language": "English",
+      "topic": "banking"
+    },
+    {
+      "id": "ZgbXo1U8eqc",
+      "subject": "economy",
+      "language": "English",
+      "topic": "inflation"
+    },
+    {
+      "id": "NV_7d0o5GFs",
+      "subject": "economy",
+      "language": "English",
+      "topic": "external-sector"
+    },
+    {
+      "id": "P35OLueRHy0",
+      "subject": "economy",
+      "language": "English",
+      "topic": "external-sector"
+    },
+    {
+      "id": "iBbB4Z0fjaM",
+      "subject": "economy",
+      "language": "English",
+      "topic": "external-sector"
+    },
+    {
+      "id": "AsBb2Q8DtYs",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "inflation"
+    },
+    {
+      "id": "gnWUo4eKpVk",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "growth-and-development"
+    },
+    {
+      "id": "YiZHlOCCkro",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "growth-and-development"
+    },
+    {
+      "id": "z2LliSXtlAk",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "banking"
+    },
+    {
+      "id": "wSk_FbBEMHI",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "banking"
+    },
+    {
+      "id": "MZlDHYB0wyA",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "banking"
+    },
+    {
+      "id": "wEhkba49yts",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "banking"
+    },
+    {
+      "id": "esnbixGuIKA",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "fiscal-policy"
+    },
+    {
+      "id": "PmK065gA1_g",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "fiscal-policy"
+    },
+    {
+      "id": "0vQLpeWHfhE",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "external-sector"
+    },
+    {
+      "id": "U9Opw504v8o",
+      "subject": "economy",
+      "language": "Hinglish",
+      "topic": "external-sector"
+    },
+    {
+      "id": "QGB8Y10-uJU",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "climate-change"
+    },
+    {
+      "id": "21PCfoTIzBQ",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "conservation"
+    },
+    {
+      "id": "obsvtJkWLzQ",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "biodiversity"
+    },
+    {
+      "id": "oXTcWamg8QE",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "conservation"
+    },
+    {
+      "id": "5TtU8JZGWao",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "climate-change"
+    },
+    {
+      "id": "v8zxcQeOdDA",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "pollution"
+    },
+    {
+      "id": "ALDvYJhDHXw",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "conservation"
+    },
+    {
+      "id": "YSAQSM7C1GM",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "biodiversity"
+    },
+    {
+      "id": "33JSiMnx9JY",
+      "subject": "environment",
+      "language": "Hindi",
+      "topic": "ecology"
+    },
+    {
+      "id": "iimIp291UOI",
+      "subject": "science",
+      "language": "Hinglish",
+      "topic": "it-and-computing"
+    },
+    {
+      "id": "An3UR9ihGbE",
+      "subject": "science",
+      "language": "Hinglish",
+      "topic": "space"
+    },
+    {
+      "id": "tfrloHEa_TQ",
+      "subject": "science",
+      "language": "Hinglish",
+      "topic": "space"
+    },
+    {
+      "id": "cKtJ2uEEeaQ",
+      "subject": "science",
+      "language": "Hinglish",
+      "topic": "biotechnology"
+    },
+    {
+      "id": "o5YQlTerQ-s",
+      "subject": "science",
+      "language": "Hinglish",
+      "topic": "biotechnology"
+    },
+    {
+      "id": "M0TVDPq_dNo",
+      "subject": "science",
+      "language": "Hinglish",
+      "topic": "biotechnology"
+    },
+    {
+      "id": "jxniiZitZMA",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "neighbourhood"
+    },
+    {
+      "id": "iIOS4YHUANI",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "bilateral-relations"
+    },
+    {
+      "id": "DAOGb4zDSEw",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "bilateral-relations"
+    },
+    {
+      "id": "JUMAKzKos5o",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "international-organisations"
+    },
+    {
+      "id": "kwiriUcIa7Q",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "international-organisations"
+    },
+    {
+      "id": "cImDm9JAawQ",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "international-organisations"
+    },
+    {
+      "id": "psSkvd2wbVY",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "international-organisations"
+    },
+    {
+      "id": "hMGSX7AnVdk",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "global-issues"
+    },
+    {
+      "id": "E_FZzfU20so",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "global-issues"
+    },
+    {
+      "id": "GeypYB5qe8M",
+      "subject": "international-relations",
+      "language": "English",
+      "topic": "global-issues"
+    }
+  ]
+}
