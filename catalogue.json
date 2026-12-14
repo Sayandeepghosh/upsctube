@@ -171,6 +171,942 @@
       "subject": "polity",
       "language": "Hindi",
       "topic": "constitution"
+    },
+    {
+      "id": "iNJgVzQ0WqY",
+      "subject": "polity",
+      "language": "English",
+      "topic": "public-policy"
+    },
+    {
+      "id": "5E_A67s8i2E",
+      "subject": "polity",
+      "language": "English",
+      "topic": "public-policy"
+    },
+    {
+      "id": "Z5kRoA4guZc",
+      "subject": "ancient-history",
+      "language": "English",
+      "topic": "buddhism-and-jainism"
+    },
+    {
+      "id": "pjtCNddWuY4",
+      "subject": "ancient-history",
+      "language": "English",
+      "topic": "buddhism-and-jainism"
+    },
+    {
+      "id": "9MvJBmjj34A",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "delhi-sultanate"
+    },
+    {
+      "id": "uhvfrlsgkds",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "delhi-sultanate"
+    },
+    {
+      "id": "UaX-tWH1HgM",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "mughal-empire"
+    },
+    {
+      "id": "r2LtL6k2ATk",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "mughal-empire"
+    },
+    {
+      "id": "331hx7EzPcM",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "vijayanagara"
+    },
+    {
+      "id": "7AERFZ2zbP8",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "vijayanagara"
+    },
+    {
+      "id": "ujgA8-nNBoE",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "bhakti-and-sufi-movements"
+    },
+    {
+      "id": "x4jeSpwsXLM",
+      "subject": "medieval-history",
+      "language": "English",
+      "topic": "bhakti-and-sufi-movements"
+    },
+    {
+      "id": "tuTI7A10GSw",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "post-independence"
+    },
+    {
+      "id": "n2rFBNhxWLA",
+      "subject": "modern-history",
+      "language": "English",
+      "topic": "post-independence"
+    },
+    {
+      "id": "dWpcnvvwfbU",
+      "subject": "world-history",
+      "language": "English",
+      "topic": "revolutions"
+    },
+    {
+      "id": "mWDldveT-dI",
+      "subject": "world-history",
+      "language": "English",
+      "topic": "revolutions"
+    },
+    {
+      "id": "dHSQAEam2yc",
+      "subject": "world-history",
+      "language": "English",
+      "topic": "world-wars"
+    },
+    {
+      "id": "IZhm5bRVzNU",
+      "subject": "world-history",
+      "language": "English",
+      "topic": "world-wars"
+    },
+    {
+      "id": "T_sGTspaF4Y",
+      "subject": "world-history",
+      "language": "English",
+      "topic": "decolonisation"
+    },
+    {
+      "id": "R9DBIKqmtq8",
+      "subject": "world-history",
+      "language": "English",
+      "topic": "decolonisation"
+    },
+    {
+      "id": "khNWzFncYrA",
+      "subject": "culture",
+      "language": "English",
+      "topic": "architecture"
+    },
+    {
+      "id": "gJrusmq0AsI",
+      "subject": "culture",
+      "language": "English",
+      "topic": "architecture"
+    },
+    {
+      "id": "qCQCqlRiM-Q",
+      "subject": "culture",
+      "language": "Hindi",
+      "topic": "literature"
+    },
+    {
+      "id": "W2ZCOirr87w",
+      "subject": "culture",
+      "language": "English",
+      "topic": "literature"
+    },
+    {
+      "id": "iBSeyxMQlWU",
+      "subject": "culture",
+      "language": "Hindi",
+      "topic": "literature"
+    },
+    {
+      "id": "l1aXtnKzOzU",
+      "subject": "culture",
+      "language": "Hindi",
+      "topic": "performing-arts"
+    },
+    {
+      "id": "RpEvfTIR_xo",
+      "subject": "culture",
+      "language": "Hindi",
+      "topic": "performing-arts"
+    },
+    {
+      "id": "To1nYXrBj-o",
+      "subject": "culture",
+      "language": "English",
+      "topic": "performing-arts"
+    },
+    {
+      "id": "9miiliHDROU",
+      "subject": "culture",
+      "language": "English",
+      "topic": "heritage"
+    },
+    {
+      "id": "yKoloOjZpoU",
+      "subject": "culture",
+      "language": "English",
+      "topic": "heritage"
+    },
+    {
+      "id": "c8VxTNwfmzM",
+      "subject": "geography",
+      "language": "English",
+      "topic": "monsoon"
+    },
+    {
+      "id": "1TeKV5sOxfU",
+      "subject": "geography",
+      "language": "English",
+      "topic": "monsoon"
+    },
+    {
+      "id": "pImbmY0oOhA",
+      "subject": "geography",
+      "language": "English",
+      "topic": "resources"
+    },
+    {
+      "id": "p8JJ82p4KpM",
+      "subject": "geography",
+      "language": "Telugu",
+      "topic": "resources"
+    },
+    {
+      "id": "QDKFuMjnDAM",
+      "subject": "geography",
+      "language": "English",
+      "topic": "population"
+    },
+    {
+      "id": "r9-S1LQkIww",
+      "subject": "geography",
+      "language": "English",
+      "topic": "population"
+    },
+    {
+      "id": "kOUTKKx2ho8",
+      "subject": "world-geography",
+      "language": "English",
+      "topic": "continents"
+    },
+    {
+      "id": "hNVD8fyIsEI",
+      "subject": "world-geography",
+      "language": "English",
+      "topic": "continents"
+    },
+    {
+      "id": "aQfyzZMimoE",
+      "subject": "world-geography",
+      "language": "English",
+      "topic": "mapping"
+    },
+    {
+      "id": "TeL0J3EKxlk",
+      "subject": "world-geography",
+      "language": "English",
+      "topic": "mapping"
+    },
+    {
+      "id": "084-mcm3oao",
+      "subject": "world-geography",
+      "language": "English",
+      "topic": "natural-resources"
+    },
+    {
+      "id": "sIM0PGv8h08",
+      "subject": "world-geography",
+      "language": "English",
+      "topic": "natural-resources"
+    },
+    {
+      "id": "Dvkvb9kr4FM",
+      "subject": "economy",
+      "language": "English",
+      "topic": "budget"
+    },
+    {
+      "id": "lk_JDpeezno",
+      "subject": "economy",
+      "language": "English",
+      "topic": "budget"
+    },
+    {
+      "id": "AxFBOBzbePM",
+      "subject": "science",
+      "language": "English",
+      "topic": "health"
+    },
+    {
+      "id": "qJq5hA4pnOk",
+      "subject": "science",
+      "language": "English",
+      "topic": "health"
+    },
+    {
+      "id": "V1HjFVI1ZvM",
+      "subject": "science",
+      "language": "English",
+      "topic": "energy"
+    },
+    {
+      "id": "xtWXYu6GpwA",
+      "subject": "science",
+      "language": "English",
+      "topic": "energy"
+    },
+    {
+      "id": "63tLLnYz7oo",
+      "subject": "internal-security",
+      "language": "English",
+      "topic": "border-management"
+    },
+    {
+      "id": "PrljVUxj56I",
+      "subject": "internal-security",
+      "language": "English",
+      "topic": "border-management"
+    },
+    {
+      "id": "NmbcQ0dSdUw",
+      "subject": "internal-security",
+      "language": "English",
+      "topic": "cyber-security"
+    },
+    {
+      "id": "xwdY7PIit70",
+      "subject": "internal-security",
+      "language": "English",
+      "topic": "cyber-security"
+    },
+    {
+      "id": "D_YEhSpD4SE",
+      "subject": "internal-security",
+      "language": "English",
+      "topic": "organised-crime"
+    },
+    {
+      "id": "8aJOkaekMOE",
+      "subject": "internal-security",
+      "language": "English",
+      "topic": "organised-crime"
+    },
+    {
+      "id": "a7H9MKeumI0",
+      "subject": "society",
+      "language": "English",
+      "topic": "diversity"
+    },
+    {
+      "id": "eWcBD_qtm8Q",
+      "subject": "society",
+      "language": "English",
+      "topic": "diversity"
+    },
+    {
+      "id": "XyPgj5ikd7I",
+      "subject": "society",
+      "language": "English",
+      "topic": "urbanisation"
+    },
+    {
+      "id": "6-CZexuimeI",
+      "subject": "society",
+      "language": "English",
+      "topic": "urbanisation"
+    },
+    {
+      "id": "n7dG64-5FD4",
+      "subject": "society",
+      "language": "English",
+      "topic": "globalisation"
+    },
+    {
+      "id": "l1CdrbAKZXM",
+      "subject": "society",
+      "language": "English",
+      "topic": "globalisation"
+    },
+    {
+      "id": "5EG_ma_zgQs",
+      "subject": "society",
+      "language": "English",
+      "topic": "social-change"
+    },
+    {
+      "id": "e7kibUziYcg",
+      "subject": "society",
+      "language": "English",
+      "topic": "social-change"
+    },
+    {
+      "id": "lqYWr17jUNQ",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "health"
+    },
+    {
+      "id": "buOm9NmL5MI",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "health"
+    },
+    {
+      "id": "vG1Xf9dxyfk",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "education"
+    },
+    {
+      "id": "TbTTB8eeGZU",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "education"
+    },
+    {
+      "id": "hnxLknO6CBY",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "welfare-schemes"
+    },
+    {
+      "id": "8toqrQW95Uw",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "welfare-schemes"
+    },
+    {
+      "id": "7Ba5I3ljZrc",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "vulnerable-groups"
+    },
+    {
+      "id": "4-Ovuzp3I70",
+      "subject": "social-justice",
+      "language": "English",
+      "topic": "vulnerable-groups"
+    },
+    {
+      "id": "_SV_AN16k6Y",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "ethical-thinkers"
+    },
+    {
+      "id": "TTN5Crx6RW0",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "ethical-thinkers"
+    },
+    {
+      "id": "erRjfN-y6wA",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "probity"
+    },
+    {
+      "id": "x4IrdWRbTPQ",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "probity"
+    },
+    {
+      "id": "qqoKWfr6AJs",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "attitude"
+    },
+    {
+      "id": "E133TDX5F9s",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "attitude"
+    },
+    {
+      "id": "kctnCiHQ4GU",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "emotional-intelligence"
+    },
+    {
+      "id": "2k9JuQwJ2pc",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "emotional-intelligence"
+    },
+    {
+      "id": "Hiwgwa641zY",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "case-studies"
+    },
+    {
+      "id": "TLH-EzAiETg",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "case-studies"
+    },
+    {
+      "id": "nmFbM9Ay5g4",
+      "subject": "ethics",
+      "language": "English",
+      "topic": "case-studies"
+    },
+    {
+      "id": "9WIwlljva_s",
+      "subject": "disaster-management",
+      "language": "English",
+      "topic": "natural-hazards"
+    },
+    {
+      "id": "KpCPOjHh224",
+      "subject": "disaster-management",
+      "language": "English",
+      "topic": "natural-hazards"
+    },
+    {
+      "id": "pUbok16LVTI",
+      "subject": "disaster-management",
+      "language": "English",
+      "topic": "risk-reduction"
+    },
+    {
+      "id": "Nv-U9K__mZQ",
+      "subject": "disaster-management",
+      "language": "English",
+      "topic": "risk-reduction"
+    },
+    {
+      "id": "KwAKjtkpdP4",
+      "subject": "disaster-management",
+      "language": "English",
+      "topic": "response-and-recovery"
+    },
+    {
+      "id": "j7eV9f8RvZs",
+      "subject": "disaster-management",
+      "language": "Hindi",
+      "topic": "response-and-recovery"
+    },
+    {
+      "id": "wquKouQTkvQ",
+      "subject": "agriculture",
+      "language": "Hindi",
+      "topic": "crops"
+    },
+    {
+      "id": "NCp93xbSwWM",
+      "subject": "agriculture",
+      "language": "English",
+      "topic": "crops"
+    },
+    {
+      "id": "ZxJRmENdzV8",
+      "subject": "agriculture",
+      "language": "English",
+      "topic": "irrigation"
+    },
+    {
+      "id": "Z9HAy9EYKKs",
+      "subject": "agriculture",
+      "language": "English",
+      "topic": "irrigation"
+    },
+    {
+      "id": "wl8LpDQ2lxs",
+      "subject": "agriculture",
+      "language": "English",
+      "topic": "food-security"
+    },
+    {
+      "id": "LOftGpXPERk",
+      "subject": "agriculture",
+      "language": "English",
+      "topic": "food-security"
+    },
+    {
+      "id": "SCvA95RnZOA",
+      "subject": "agriculture",
+      "language": "English",
+      "topic": "agricultural-markets"
+    },
+    {
+      "id": "Mist4zw3e3I",
+      "subject": "agriculture",
+      "language": "English",
+      "topic": "agricultural-markets"
+    },
+    {
+      "id": "XFTyFQt_nn0",
+      "subject": "current-affairs",
+      "language": "English",
+      "topic": "monthly-review"
+    },
+    {
+      "id": "hCph8bgnSDA",
+      "subject": "current-affairs",
+      "language": "English",
+      "topic": "monthly-review"
+    },
+    {
+      "id": "Ru1dflubqvY",
+      "subject": "current-affairs",
+      "language": "English",
+      "topic": "government-reports"
+    },
+    {
+      "id": "WmBDI9DssyI",
+      "subject": "current-affairs",
+      "language": "English",
+      "topic": "government-reports"
+    },
+    {
+      "id": "iPLH1Eg0R1Q",
+      "subject": "current-affairs",
+      "language": "English",
+      "topic": "international-news"
+    },
+    {
+      "id": "FSCtJtdqEj0",
+      "subject": "current-affairs",
+      "language": "English",
+      "topic": "international-news"
+    },
+    {
+      "id": "TC8RsokrBZE",
+      "subject": "csat",
+      "language": "English",
+      "topic": "comprehension"
+    },
+    {
+      "id": "VmP_aDjsbcs",
+      "subject": "csat",
+      "language": "English",
+      "topic": "comprehension"
+    },
+    {
+      "id": "Gdm_G6aADKA",
+      "subject": "csat",
+      "language": "English",
+      "topic": "logical-reasoning"
+    },
+    {
+      "id": "oLlo5KaaK3M",
+      "subject": "csat",
+      "language": "Hindi",
+      "topic": "logical-reasoning"
+    },
+    {
+      "id": "xtj2ylwGwrg",
+      "subject": "csat",
+      "language": "English",
+      "topic": "data-interpretation"
+    },
+    {
+      "id": "Tbj6dTuZ8W8",
+      "subject": "csat",
+      "language": "English",
+      "topic": "data-interpretation"
+    },
+    {
+      "id": "nchqJu5T3h0",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "history"
+    },
+    {
+      "id": "k_Y4wqCaFlI",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "history"
+    },
+    {
+      "id": "VSW2aCNE5uk",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "civics"
+    },
+    {
+      "id": "Y3UE_WfVlmM",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "civics"
+    },
+    {
+      "id": "zo-VF8zH9eM",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "economics"
+    },
+    {
+      "id": "jxgVI9Mur-M",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "economics"
+    },
+    {
+      "id": "q68kIdOnEtk",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "science"
+    },
+    {
+      "id": "5oBGXEuvx3E",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "science"
+    },
+    {
+      "id": "cFMtBKe2_iE",
+      "subject": "ncert",
+      "language": "English",
+      "topic": "science"
+    },
+    {
+      "id": "Od06V_BCWr0",
+      "subject": "essay",
+      "language": "English",
+      "topic": "philosophical-essays"
+    },
+    {
+      "id": "ZplzvZHDF-Y",
+      "subject": "essay",
+      "language": "English",
+      "topic": "philosophical-essays"
+    },
+    {
+      "id": "GNL1_tNTqpw",
+      "subject": "essay",
+      "language": "English",
+      "topic": "topical-essays"
+    },
+    {
+      "id": "MGfvbAXx6Zc",
+      "subject": "essay",
+      "language": "English",
+      "topic": "topical-essays"
+    },
+    {
+      "id": "yaekrWNGbN8",
+      "subject": "essay",
+      "language": "English",
+      "topic": "structure-and-practice"
+    },
+    {
+      "id": "Kt96S1ESffU",
+      "subject": "essay",
+      "language": "English",
+      "topic": "structure-and-practice"
+    },
+    {
+      "id": "v_63VQTRA70",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-1"
+    },
+    {
+      "id": "SUI3QDn0x5U",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-1"
+    },
+    {
+      "id": "_ZbEzZ_e8aw",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-2"
+    },
+    {
+      "id": "U7PU8f75tfE",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-2"
+    },
+    {
+      "id": "i6AeL5oGau4",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-3"
+    },
+    {
+      "id": "e8p4jpS072M",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-3"
+    },
+    {
+      "id": "v2HxSxFFbBo",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-4"
+    },
+    {
+      "id": "DEvnuN_eBYo",
+      "subject": "answer-writing",
+      "language": "English",
+      "topic": "gs-paper-4"
+    },
+    {
+      "id": "PmyxBgGGPBM",
+      "subject": "pyq",
+      "language": "English",
+      "topic": "mains"
+    },
+    {
+      "id": "KszedBGzMFI",
+      "subject": "pyq",
+      "language": "English",
+      "topic": "mains"
+    },
+    {
+      "id": "ctK4HuWMZB4",
+      "subject": "pyq",
+      "language": "English",
+      "topic": "csat"
+    },
+    {
+      "id": "jzQMtBbAddA",
+      "subject": "pyq",
+      "language": "English",
+      "topic": "csat"
+    },
+    {
+      "id": "jgz4dxMNpxQ",
+      "subject": "pyq",
+      "language": "English",
+      "topic": "optional-papers"
+    },
+    {
+      "id": "d_TROlwu60M",
+      "subject": "pyq",
+      "language": "English",
+      "topic": "optional-papers"
+    },
+    {
+      "id": "bmKyqobJjB4",
+      "subject": "optional",
+      "language": "English",
+      "topic": "anthropology"
+    },
+    {
+      "id": "JRAmcUnB0pA",
+      "subject": "optional",
+      "language": "English",
+      "topic": "anthropology"
+    },
+    {
+      "id": "1aWOVCQfvro",
+      "subject": "optional",
+      "language": "English",
+      "topic": "geography"
+    },
+    {
+      "id": "KLnWz0_6AFE",
+      "subject": "optional",
+      "language": "English",
+      "topic": "geography"
+    },
+    {
+      "id": "WdX6tozhlGA",
+      "subject": "optional",
+      "language": "English",
+      "topic": "history"
+    },
+    {
+      "id": "-a2i2oZx_D8",
+      "subject": "optional",
+      "language": "English",
+      "topic": "history"
+    },
+    {
+      "id": "Za18GZVCD0E",
+      "subject": "optional",
+      "language": "English",
+      "topic": "mathematics"
+    },
+    {
+      "id": "PA28_lXg_IU",
+      "subject": "optional",
+      "language": "English",
+      "topic": "mathematics"
+    },
+    {
+      "id": "TuYwJXXZpTg",
+      "subject": "optional",
+      "language": "English",
+      "topic": "political-science-and-international-relations"
+    },
+    {
+      "id": "g3biLxrhY4M",
+      "subject": "optional",
+      "language": "English",
+      "topic": "political-science-and-international-relations"
+    },
+    {
+      "id": "rsZb2fcSby8",
+      "subject": "optional",
+      "language": "English",
+      "topic": "public-administration"
+    },
+    {
+      "id": "EGkej0zAO4o",
+      "subject": "optional",
+      "language": "English",
+      "topic": "public-administration"
+    },
+    {
+      "id": "zaZQoqs6IrA",
+      "subject": "optional",
+      "language": "English",
+      "topic": "sociology"
+    },
+    {
+      "id": "PwtXt4HCvio",
+      "subject": "optional",
+      "language": "English",
+      "topic": "sociology"
+    },
+    {
+      "id": "zYCa9SvWSFw",
+      "subject": "optional",
+      "language": "English",
+      "topic": "philosophy"
+    },
+    {
+      "id": "xruBqP-c4CQ",
+      "subject": "optional",
+      "language": "English",
+      "topic": "philosophy"
+    },
+    {
+      "id": "fM2373z6wFI",
+      "subject": "optional",
+      "language": "English",
+      "topic": "literature"
+    },
+    {
+      "id": "OFQBpU-SbtI",
+      "subject": "optional",
+      "language": "English",
+      "topic": "literature"
+    },
+    {
+      "id": "FZ1AEQvV1vI",
+      "subject": "optional",
+      "language": "English",
+      "topic": "other-options"
+    },
+    {
+      "id": "TeqRFNG0Z5o",
+      "subject": "optional",
+      "language": "English",
+      "topic": "other-options"
     }
   ],
   "overrides": [

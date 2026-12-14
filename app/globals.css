@@ -105,6 +105,7 @@ header {
   color: var(--violet);
 }
 header form {
+  position: relative;
   gap: 12px;
   width: min(46vw, 600px);
   border: 1px solid var(--line);
@@ -126,6 +127,51 @@ header input::placeholder {
 }
 header form:focus-within {
   box-shadow: 0 0 0 2px var(--violet);
+}
+.suggestions {
+  position: absolute;
+  inset: calc(100% + 9px) 0 auto;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg);
+  box-shadow: 0 12px 32px #14133020;
+  max-height: min(65dvh, 450px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.suggestions button {
+  display: flex;
+  width: 100%;
+  text-align: left;
+  align-items: center;
+  gap: 13px;
+  padding: 9px 12px;
+  border-radius: 12px;
+}
+.suggestions button:hover,
+.suggestions button[aria-selected="true"] {
+  background: var(--tint);
+}
+.suggestions svg {
+  color: var(--violet);
+}
+.suggestions span {
+  min-width: 0;
+}
+.suggestions b,
+.suggestions small {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.suggestions b {
+  font-weight: 550;
+  color: var(--ink);
+}
+.suggestions small {
+  font-size: 12px;
 }
 kbd {
   font: 13px system-ui;
@@ -490,6 +536,7 @@ summary {
     color: var(--ink);
   }
   .searching header form {
+    overflow: visible;
     position: absolute;
     width: auto;
     inset: 10px 15px;
@@ -500,7 +547,7 @@ summary {
     position: absolute;
     width: 38px;
     opacity: 0;
-    right: 50px;
+    right: 0;
     cursor: pointer;
   }
   .searching header input {

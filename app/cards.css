@@ -78,6 +78,18 @@
   justify-content: start;
   border: none;
 }
+.mini-player {
+  position: fixed;
+  z-index: 39;
+  bottom: 16px;
+  right: 16px;
+  width: min(416px, calc(100vw - 32px));
+  border-radius: 14px;
+  background: var(--bg);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 35px #11132c35;
+}
 .watch {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(320px, 32%);

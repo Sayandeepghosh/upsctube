@@ -138,6 +138,7 @@ export async function fetchSource(
   kind: Kind,
   id: string,
   progress: (message: string) => Promise<void>,
+  prefetched?: ReadonlyMap<string, Detail>,
 ) {
   let info: Info | undefined;
   const items = new Map<string, { position: number; reason: string }>();
@@ -196,20 +197,27 @@ export async function fetchSource(
     } while (pageToken);
   } else
     items.set(id, { position: 0, reason: "Private, deleted or unavailable" });
-  const ids = [...items.keys()],
-    details = new Map<string, Detail>();
+  const details =
+    kind === "video" && prefetched
+      ? prefetched
+      : await fetchDetails([...items.keys()], progress);
+  return { info, items, details, repeats };
+}
+export async function fetchDetails(
+  ids: string[],
+  progress?: (message: string) => Promise<void>,
+) {
+  const details = new Map<string, Detail>();
   for (let i = 0; i < ids.length; i += 50) {
     const batch = ids.slice(i, i + 50);
-    const result = z
-      .object({ items: z.array(video) })
-      .parse(
-        await request("videos", {
-          part: "snippet,contentDetails,status",
-          id: batch.join(","),
-        }),
-      );
+    const result = z.object({ items: z.array(video) }).parse(
+      await request("videos", {
+        part: "snippet,contentDetails,status",
+        id: batch.join(","),
+      }),
+    );
     for (const row of result.items) details.set(row.id, row);
-    await progress(
+    await progress?.(
       "Checked " +
         Math.min(i + 50, ids.length) +
         " of " +
@@ -217,5 +225,5 @@ export async function fetchSource(
         " videos",
     );
   }
-  return { info, items, details, repeats };
+  return details;
 }

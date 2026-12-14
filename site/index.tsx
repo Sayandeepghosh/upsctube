@@ -60,7 +60,7 @@ async function start() {
           await renderCatalogue(data, { route }, Object.fromEntries(params))
         );
       if (current !== revision) return;
-      root.render(<Shell>{content}</Shell>);
+      root.render(<Shell searchRows={snapshot.entries}>{content}</Shell>);
       window.scrollTo(0, 0);
     } catch (e) {
       if (e instanceof MissingRoute)

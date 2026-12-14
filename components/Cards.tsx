@@ -133,7 +133,15 @@ export function Thumb({ v }: { v: Lecture }) {
     </div>
   );
 }
-function VideoCard({ v, history }: { v: Lecture; history?: boolean }) {
+function VideoCard({
+  v,
+  history,
+  resume,
+}: {
+  v: Lecture;
+  history?: boolean;
+  resume?: boolean;
+}) {
   const lib = useLibrary(),
     [open, set] = useState(false),
     box = useRef<HTMLDivElement>(null);
@@ -160,6 +168,12 @@ function VideoCard({ v, history }: { v: Lecture; history?: boolean }) {
       <Link href={href(v)}>
         <Thumb v={v} />
         <h3 className="line-clamp-2 mr-7 mt-3">{v.title}</h3>
+        {resume && lib.history[v.id] && (
+          <div className="accent flex items-center gap-1 mt-2 text-sm font-semibold">
+            <Play size={14} />
+            Resume at {formatTime(lib.history[v.id].seconds)}
+          </div>
+        )}
       </Link>
       <button
         aria-label={saved ? "Remove from Watch Later" : "Watch Later"}
@@ -199,15 +213,17 @@ function VideoCard({ v, history }: { v: Lecture; history?: boolean }) {
 export function Videos({
   items,
   history,
+  resume,
 }: {
   items: Lecture[];
   history?: boolean;
+  resume?: boolean;
 }) {
   useEffect(() => remember(items), [items]);
   return (
     <div className="cards">
       {items.map((v) => (
-        <VideoCard key={v.id} v={v} history={history} />
+        <VideoCard key={v.id} v={v} history={history} resume={resume} />
       ))}
     </div>
   );

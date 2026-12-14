@@ -2,7 +2,14 @@
 import { useSyncExternalStore, useEffect, useState } from "react";
 import Link from "next/link";
 import { Clock3, ThumbsUp, History, MonitorPlay } from "lucide-react";
-import { initial, read, save, historyIds, type Library } from "@/lib/library";
+import {
+  initial,
+  read,
+  save,
+  historyIds,
+  inProgressIds,
+  type Library,
+} from "@/lib/library";
 import type { Lecture } from "@/lib/catalogue";
 import { Videos } from "./Cards";
 let cache: Library | undefined;
@@ -38,12 +45,17 @@ export function LibraryPage({
   list,
   localLookup,
 }: {
-  list: "later" | "liked" | "history";
+  list: "later" | "liked" | "history" | "continue";
   localLookup?: (ids: string[]) => Lecture[];
 }) {
   const lib = useLibrary();
   const [size, more] = useState(24);
-  const allIds = list === "history" ? historyIds(lib) : lib[list];
+  const allIds =
+    list === "continue"
+      ? inProgressIds(lib)
+      : list === "history"
+        ? historyIds(lib)
+        : lib[list];
   const ids = allIds.slice(0, size);
   const [rows, set] = useState<Lecture[]>([]),
     [failed, error] = useState(false);
@@ -79,6 +91,11 @@ export function LibraryPage({
   const [title, hint, Icon] = (
     {
       liked: ["Liked", "Like a lecture to find it here.", ThumbsUp],
+      continue: [
+        "Keep Watching",
+        "Start a lecture and come back here to pick up where you left off on this device.",
+        MonitorPlay,
+      ],
       later: [
         "Watch Later",
         "Save lectures from the video menu to build your queue.",
@@ -126,7 +143,11 @@ export function LibraryPage({
         </p>
       ) : (
         <>
-          <Videos items={rows} history={list === "history"} />
+          <Videos
+            items={rows}
+            history={list === "history"}
+            resume={list === "continue"}
+          />
           {rows.length < ids.length && (
             <p>Some lectures are loading or no longer available.</p>
           )}

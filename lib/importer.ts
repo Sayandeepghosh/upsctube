@@ -2,6 +2,7 @@ import { Prisma } from "@prisma/client";
 import { db } from "./db";
 import {
   type Assignment,
+  type Detail,
   type Info,
   type Kind,
   image,
@@ -114,6 +115,7 @@ export async function synchronize(
   kind: Kind,
   input: string,
   assign?: Assignment,
+  prefetched?: ReadonlyMap<string, Detail>,
 ) {
   const key = extract(input, kind);
   const log = await db.syncLog.create({
@@ -121,9 +123,14 @@ export async function synchronize(
   });
   const where = { id: log.id };
   try {
-    const result = await fetchSource(kind, key, async (status) => {
-      await db.syncLog.update({ where, data: { status } });
-    });
+    const result = await fetchSource(
+      kind,
+      key,
+      async (status) => {
+        await db.syncLog.update({ where, data: { status } });
+      },
+      prefetched,
+    );
     const { info, items, details, repeats } = result;
     return await db.$transaction(
       async (tx) => {

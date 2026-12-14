@@ -1,7 +1,9 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef, useMemo } from "react";
+import { buildSuggestions, type SearchRow } from "@/lib/suggestions";
+import { Playback } from "./Player";
 import {
   Menu,
   House,
@@ -11,7 +13,7 @@ import {
   LayoutGrid,
   ListVideo,
   ThumbsUp,
-  RectangleEllipsis,
+  MonitorPlay,
   Search,
   Moon,
   Sun,
@@ -20,7 +22,7 @@ import {
 const groups = [
   [
     ["", "Home", House],
-    ["longs", "Longs", RectangleEllipsis],
+    ["continue", "Keep Watching", MonitorPlay],
   ],
   [
     ["liked", "Liked", ThumbsUp],
@@ -33,7 +35,13 @@ const groups = [
   ],
   [["settings", "Settings", Settings]],
 ] as const;
-export function Shell({ children }: { children: React.ReactNode }) {
+export function Shell({
+  children,
+  searchRows,
+}: {
+  children: React.ReactNode;
+  searchRows?: SearchRow[];
+}) {
   const path = usePathname(),
     router = useRouter(),
     q = useSearchParams().get("q") || "";
@@ -41,6 +49,30 @@ export function Shell({ children }: { children: React.ReactNode }) {
     [open, drawer] = useState(false),
     [searching, expand] = useState(false);
   const field = useRef<HTMLInputElement>(null);
+  const [rows, setRows] = useState<SearchRow[]>();
+  const [input, setInput] = useState(""),
+    [active, highlight] = useState(-1);
+  const suggest = useMemo(
+    () => buildSuggestions(searchRows ?? rows ?? []),
+    [searchRows, rows],
+  );
+  const matches = searching ? suggest(input) : [];
+  const selected = matches[active];
+  useEffect(() => {
+    if (!searching || rows || searchRows) return;
+    const controller = new AbortController();
+    fetch("/api/suggestions", { signal: controller.signal })
+      .then((res) => (res.ok ? res.json() : undefined))
+      .then(setRows)
+      .catch(() => {});
+    return () => controller.abort();
+  }, [searching, rows, searchRows]);
+  function navigate(href: string) {
+    drawer(false);
+    expand(false);
+    field.current?.blur();
+    router.push(href);
+  }
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -109,29 +141,92 @@ export function Shell({ children }: { children: React.ReactNode }) {
           onSubmit={(e) => {
             e.preventDefault();
             const term = field.current?.value.trim();
-            if (term) {
-              router.push("/search?q=" + encodeURIComponent(term));
-              drawer(false);
-              expand(false);
-              field.current?.blur();
-            }
+            if (selected) navigate(selected.href);
+            else if (term) navigate("/search?q=" + encodeURIComponent(term));
+            else field.current?.focus();
           }}
         >
           <button type="submit" aria-label="Search">
             <Search size={19} />
           </button>
           <input
-            key={q}
+            key={path + "?" + q}
             defaultValue={q}
             ref={field}
             maxLength={160}
             aria-label="Search lectures"
             type="search"
             placeholder="Search lectures, topics, or channels"
-            onFocus={() => expand(true)}
+            autoComplete="off"
+            role="combobox"
+            aria-expanded={!!matches.length}
+            aria-controls="search-options"
+            aria-autocomplete="list"
+            aria-activedescendant={
+              selected ? "suggestion-" + active : undefined
+            }
+            onFocus={(e) => {
+              setInput(e.currentTarget.value);
+              highlight(-1);
+              expand(true);
+            }}
+            onChange={(e) => {
+              setInput(e.target.value);
+              highlight(-1);
+            }}
+            onKeyDown={(e) => {
+              if (!matches.length || !["ArrowDown", "ArrowUp"].includes(e.key))
+                return;
+              e.preventDefault();
+              const next =
+                e.key === "ArrowDown"
+                  ? (active + 1) % matches.length
+                  : active <= 0
+                    ? matches.length - 1
+                    : active - 1;
+              highlight(next);
+              document
+                .getElementById("suggestion-" + next)
+                ?.scrollIntoView({ block: "nearest" });
+            }}
             onBlur={() => expand(false)}
           />
           <kbd>/</kbd>
+          {matches.length > 0 && (
+            <div
+              className="suggestions"
+              id="search-options"
+              role="listbox"
+              aria-label="Search suggestions"
+            >
+              {matches.map((item, i) => {
+                const Icon =
+                  item.kind === "category"
+                    ? LayoutGrid
+                    : item.kind === "video"
+                      ? MonitorPlay
+                      : Search;
+                return (
+                  <button
+                    type="button"
+                    key={item.href}
+                    role="option"
+                    id={"suggestion-" + i}
+                    aria-selected={active === i}
+                    tabIndex={-1}
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={() => navigate(item.href)}
+                  >
+                    <Icon size={18} />
+                    <span>
+                      <b>{item.label}</b>
+                      <small>{item.detail}</small>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </form>
         <button
           aria-label="Toggle theme"
@@ -181,7 +276,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
           </div>
         ))}
       </nav>
-      <main onClick={() => drawer(false)}>{children}</main>
+      <Playback>
+        <main onClick={() => drawer(false)}>{children}</main>
+      </Playback>
     </div>
   );
 }

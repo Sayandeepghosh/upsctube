@@ -57,3 +57,9 @@ export function historyIds(state: Library) {
     (a, b) => state.history[b].at - state.history[a].at,
   );
 }
+export function inProgressIds(state: Library) {
+  return historyIds(state).filter((id) => {
+    const entry = state.history[id];
+    return !entry.done && entry.seconds > 0;
+  });
+}

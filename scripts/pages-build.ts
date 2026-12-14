@@ -12,6 +12,7 @@ import tailwind from "@tailwindcss/postcss";
 import { build } from "esbuild";
 import { db } from "../lib/db";
 import { courses } from "../lib/catalogue";
+import { subjects } from "../lib/subjects";
 import manifest from "../app/manifest";
 import type { Entry, Collection, Snapshot } from "../site/catalogue";
 
@@ -30,6 +31,13 @@ async function exportCatalogue(): Promise<Snapshot> {
  WHERE v.lastSyncedAt>${cutoff} AND (p.id IS NULL OR p.lastSyncedAt>${cutoff}) ORDER BY v.id`;
   if (!entries.length)
     throw Error("No available lectures. Refusing to publish an empty site.");
+  const covered = new Set(
+    entries.filter((v) => v.duration > 0).map((v) => v.slug + "/" + v.topic),
+  );
+  const missing = subjects
+    .flatMap((s) => s.topics.map((t) => s.slug + "/" + t.slug))
+    .filter((key) => !covered.has(key));
+  if (missing.length) throw Error("Missing lectures in " + missing.join(", "));
   const collections: Collection[] = [];
   for (let page = 1; ; page++) {
     const result = await courses({ page });

@@ -4,6 +4,8 @@
 
 ## GitHub Pages
 
+The Pages build checks every syllabus topic for a playable lecture before publishing. If coverage fails, replace unavailable sources and rerun the workflow.
+
 The public version uses the same React screens as the local Next.js app. Hash links work on reload at the project URL. Searching, filtering, shuffling and library lookups run in your browser against a published snapshot. Progress stays on the current device and origin. Playback uses the official embedded YouTube player.
 
 GitHub Pages serves static files. The [maintainer page](https://sayandeepghosh.github.io/upsctube/#/admin) links to repository controls protected by GitHub sign-in. The full password-protected importer and SQLite administration run locally. The local database and personal library are never uploaded.
@@ -12,7 +14,7 @@ The Pages workflow runs on main pushes, manual dispatch and daily at 22:17 UTC (
 
 To change the public sources, edit the curated IDs, language, subject and topic in `catalogue.json`, or use the local admin panel followed by `npm run pages:sources`. That command replaces the source list from the local database, so review the diff before committing and pushing. Changes made only on localhost stay local. The next successful deployment picks up additions to existing YouTube playlists automatically. Run `npm run pages:build` to build a static preview from an initialized local catalogue. The deployment-only `pages:import` command requires an empty, migrated and seeded database.
 
-UPSCTube is a local-first catalogue of curated UPSC Civil Services lectures. Ordinary visitors need no account. The home feed, Longs, categories, playlists, search and recommendations query SQLite. Only an authenticated curator or the local sync command can request catalogue metadata from YouTube. The watch page loads the official YouTube player.
+UPSCTube is a local-first catalogue of curated UPSC Civil Services lectures. Ordinary visitors need no account. The home feed, categories, playlists, search and recommendations query SQLite. Only an authenticated curator or the local sync command can request catalogue metadata from YouTube. The watch page loads the official YouTube player.
 
 ## Windows quick start
 
@@ -58,8 +60,9 @@ ADMIN_PASSWORD=
 
 - Home has a six-hour shuffle seed and a **Shuffle** button. Pages preserve the seed. A mix of subject, channel, language and publication age determines the order. Imports or removals during paging can change the available set.
 - **Categories → Indian Polity and Governance** lists only languages with playable content. The last choice is remembered per subject and shared with its subcategories where available. Hindi and Hinglish are distinct. Home ignores subject preferences.
-- The search field or **/** searches local SQLite FTS5 across titles, descriptions, channels, course titles and topics. It matches word prefixes including Devanagari. **Settings** changes the 30-minute Longs threshold.
-- **Watch Later**, **Liked**, history, progress and language choices live in browser storage. The library sends batches of video IDs to the site's read-only catalogue lookup to display current metadata. It creates no user profile. Playback updates on play, pause, end, page exit and approximately every ten seconds while playing. Resume depends on player support. **Settings → Clear local data** removes personal state on that device.
+- The search field or **/** searches local SQLite FTS5 across titles, descriptions, channels, course titles and topics. It matches word prefixes including Devanagari. Type to see subjects, topics, channels and lectures. Use the arrow keys and Enter to open a suggestion, or press Enter without a selection to search.
+- **Keep Watching** lists unfinished lectures with saved timestamps, most recent first. Playback resumes in the same browser on the same site. The picture-in-picture button uses a separate floating window when supported and an in-page mini player otherwise. YouTube may require pressing Play after moving the player.
+- **Watch Later**, **Liked**, history, progress and language choices live in browser storage. The library sends batches of video IDs to the site's read-only catalogue lookup to display current metadata. It creates no user profile. Playback updates on play, pause, end, page exit and approximately every three seconds while playing. Resume depends on player support. **Settings → Clear local data** removes personal state on that device.
 - Install the production site through a supporting browser on HTTPS or loopback. The service worker caches the offline shell and app icons. After an online visit, open or reload the app offline to see local library entries and recently viewed metadata. Cached titles expire after at most one day and never outlive their catalogue window. Older entries show their ID. Thumbnails, new searches and playback need connectivity. No YouTube video or player files are cached by UPSCTube.
 
 ## Synchronization and retention

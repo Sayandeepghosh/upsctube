@@ -3,7 +3,7 @@ import { z } from "zod";
 import { readFile } from "node:fs/promises";
 import { db } from "../lib/db";
 import { synchronize, rebuild } from "../lib/importer";
-import { assignment, extract } from "../lib/youtube";
+import { assignment, extract, fetchDetails } from "../lib/youtube";
 const source = assignment.extend({ id: z.string() });
 const manifest = z.object({
   playlists: z.array(source),
@@ -29,12 +29,16 @@ async function run() {
   for (const row of [...data.playlists, ...data.videos, ...data.overrides])
     lookup(row);
   for (const kind of ["playlist", "video"] as const) {
+    const details =
+      kind === "video"
+        ? await fetchDetails(data.videos.map((row) => extract(row.id, "video")))
+        : undefined;
     const seen = new Set<string>();
     for (const row of kind === "playlist" ? data.playlists : data.videos) {
       const id = extract(row.id, kind);
       if (seen.has(id)) throw Error("Repeated source " + id);
       seen.add(id);
-      const result = await synchronize(kind, id, row);
+      const result = await synchronize(kind, id, row, details);
       if (result.errorMessage)
         throw Error("Unable to refresh " + id + " — " + result.errorMessage);
       console.log(

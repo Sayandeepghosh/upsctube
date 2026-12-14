@@ -1,6 +1,7 @@
 import { Prisma } from "@prisma/client";
 import { db } from "./db";
 import { languages } from "./subjects";
+import type { SearchRow } from "./suggestions";
 export type Lecture = {
   expires: number;
   id: string;
@@ -72,6 +73,11 @@ function conditions(f: Filter) {
     );
   }
   return Prisma.join(parts, " AND ");
+}
+export async function searchRows() {
+  return db.$queryRaw<
+    SearchRow[]
+  >`SELECT DISTINCT v.youtubeVideoId AS id, v.title,c.name AS channel,s.slug,t.slug AS topic ${from} WHERE ${conditions({})} ORDER BY v.id`;
 }
 export async function counts(f: Filter) {
   const rows = await db.$queryRaw<

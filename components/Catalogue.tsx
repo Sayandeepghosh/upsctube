@@ -81,7 +81,7 @@ async function subjectPage(
   const choices = await counts({ slug, topic });
   const language = choices.find((c) => c.language === q.lang)?.language;
   const filter = { slug, topic, language };
-  const [list, feed] = language
+  const [list, feed] = choices.length
     ? await Promise.all([
         courses({ ...filter, page: q.cp }),
         lectures({ ...filter, page: q.page }),
@@ -102,7 +102,7 @@ async function subjectPage(
       </h1>
       {choices.length > 0 && (
         <>
-          {!language && <p className="mt-4">Choose a lecture language</p>}
+          {!language && <p className="mt-4">Filter by lecture language</p>}
           <Languages choices={choices} selected={language} slug={slug} />
         </>
       )}
@@ -229,6 +229,7 @@ export async function renderCatalogue(
   switch (section) {
     case "settings":
       return <Settings />;
+    case "continue":
     case "history":
     case "liked":
     case "later":
